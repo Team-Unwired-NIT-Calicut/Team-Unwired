@@ -61,8 +61,8 @@ function DesktopPage() {
   return <div className="desktop-page">
     <div className="desktop-hero">
       <section id="home" className="hero-art" style={{ transform: `scale(${heroScale})` }} aria-label="Team Unwired" data-landing-hero>
-        <Layer src="team-wordmark-clean.png" box={{ x: -18, y: 231, w: 783, h: 193 }} className="brightness-[.56]" alt="TEAM" />
-        <Layer src="gemini-generated-image-bogtqzbogtqzbogt1.png" box={{ x: 438, y: 378, w: 922, h: 226 }} alt="UNWIRED" />
+        <Layer src="team-wordmark-clean.png" box={{ x: -18, y: 231, w: 783, h: 193 }} className="hero-wordmark" alt="TEAM" />
+        <Layer src="gemini-generated-image-bogtqzbogtqzbogt1.png" box={{ x: 438, y: 378, w: 922, h: 226 }} className="hero-wordmark" alt="UNWIRED" />
       </section>
       <div className="hero-header">
         <img src={asset("logo1.png")} alt="Team Unwired logo" className="hero-logo" />
@@ -88,8 +88,8 @@ function MobilePage() {
         <SiteNav onSectionNavigate={(id) => navigateToSection(id, true)} />
       </div>
       <div className="absolute inset-x-0 top-1/2 z-10 -translate-y-1/2">
-        <img src={asset("team-wordmark-clean.png")} alt="TEAM" className="w-[72%] brightness-[.56]" />
-        <img src={asset("gemini-generated-image-bogtqzbogtqzbogt1.png")} alt="UNWIRED" className="ml-[18%] w-[81%]" />
+        <img src={asset("team-wordmark-clean.png")} alt="TEAM" className="hero-wordmark w-[72%]" />
+        <img src={asset("gemini-generated-image-bogtqzbogtqzbogt1.png")} alt="UNWIRED" className="hero-wordmark ml-[18%] w-[81%]" />
       </div>
     </header>
     <main>
