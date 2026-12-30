@@ -6,8 +6,8 @@
   justify-content: flex-end;
   gap: clamp(16px, 2vw, 30px);
   color: rgba(255, 255, 255, .9);
-  font-family: "Alte Haas Grotesk", Arial, sans-serif;
-  font-weight: 400;
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 600;
 }
 
 .links {
@@ -73,9 +73,7 @@
   background: linear-gradient(145deg, #20211e, #151514 75%);
   box-shadow: 0 12px 28px rgb(0 0 0 / .45);
   color: #f0eee7;
-  font: 400 19px/1.2 var(--font-jersey);
-  letter-spacing: .035em;
-  text-transform: uppercase;
+  font: 600 21px/1.2 "EB Garamond", Georgia, "Times New Roman", serif;
 }
 
 .menu a {
