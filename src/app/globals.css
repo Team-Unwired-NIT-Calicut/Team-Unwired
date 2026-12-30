@@ -33,7 +33,7 @@ a:hover { text-decoration: underline; }
 .landing-video::after { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.52); pointer-events: none; }
 .desktop-page { position: relative; z-index: 1; display: block; width: 100%; overflow: hidden; }
 .desktop-hero { position: relative; z-index: 1; height: 100dvh; overflow: hidden; }
-.hero-art { position: absolute; left: calc(50% - 720px); top: calc(50% - 429.5px); width: 1440px; height: 859px; overflow: hidden; transform-origin: center center; font-family: Inter, Arial, sans-serif; }
+.hero-art { position: absolute; left: 50%; top: 50%; width: min(100%, 167.637dvh); height: auto; aspect-ratio: 1440 / 859; transform: translate(-50%, -50%); overflow: hidden; font-family: Inter, Arial, sans-serif; }
 .hero-wordmark { opacity: 1; filter: brightness(0) invert(55.6863%); }
 .hero-header { position: absolute; z-index: 30; top: 40px; left: 50%; display: flex; align-items: center; justify-content: space-between; width: min(100%, 1440px); padding: 0 100px 0 62px; transform: translateX(-50%); }
 .hero-logo { display: block; width: 156px; height: 88px; object-fit: contain; }

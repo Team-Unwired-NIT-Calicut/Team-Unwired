@@ -19,7 +19,7 @@ const NEXT_SECTION_SCROLL_DURATION = 1; // seconds
 type Box = { x: number; y: number; w: number; h: number; opacity?: number; radius?: number; fit?: "cover" | "contain" };
 
 function Layer({ src, box, alt = "", className = "" }: { src: string; box: Box; alt?: string; className?: string }) {
-  return <img src={asset(src)} alt={alt} className={`absolute ${className}`} style={{ left: box.x, top: box.y, width: box.w, height: box.h, opacity: box.opacity, borderRadius: box.radius, objectFit: box.fit ?? "cover" }} />;
+  return <img src={asset(src)} alt={alt} className={`absolute ${className}`} style={{ left: `${box.x / 1440 * 100}%`, top: `${box.y / 859 * 100}%`, width: `${box.w / 1440 * 100}%`, height: `${box.h / 859 * 100}%`, opacity: box.opacity, borderRadius: box.radius, objectFit: box.fit ?? "cover" }} />;
 }
 
 function LandingVideo() {
@@ -49,18 +49,10 @@ function navigateToSection(id: string, mobile = false) {
 }
 
 function DesktopPage() {
-  const [viewport, setViewport] = useState({ width: 1440, height: 859 });
-  useEffect(() => {
-    const update = () => setViewport({ width: window.innerWidth, height: window.innerHeight });
-    update();
-    window.addEventListener("resize", update);
-    return () => window.removeEventListener("resize", update);
-  }, []);
-  const heroScale = Math.max(viewport.width / 1440, viewport.height / 859);
 
   return <div className="desktop-page">
     <div className="desktop-hero">
-      <section id="home" className="hero-art" style={{ transform: `scale(${heroScale})` }} aria-label="Team Unwired" data-landing-hero>
+      <section id="home" className="hero-art" aria-label="Team Unwired" data-landing-hero>
         <Layer src="team-wordmark-clean.png" box={{ x: -18, y: 231, w: 783, h: 193 }} className="hero-wordmark" alt="TEAM" />
         <Layer src="gemini-generated-image-bogtqzbogtqzbogt1.png" box={{ x: 438, y: 378, w: 922, h: 226 }} className="hero-wordmark" alt="UNWIRED" />
       </section>
