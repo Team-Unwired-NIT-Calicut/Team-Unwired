@@ -686,6 +686,67 @@ export const teamBatches: readonly TeamBatch[] = [
         photo: "b25-abhiram-thorne.webp",
         linkedin: "https://www.linkedin.com/in/thorne-abhiram-4b3ab740a",
       },
+      {
+        name: "Ananthu Venkatesh",
+        position: "BAJA Engineer",
+        photo: "b25-ananthu-venkatesh.webp",
+      },
+      {
+        name: "Sriya Dinesh",
+        position: "BAJA Engineer",
+        photo: "b25-sriya-dinesh.webp",
+      },
+      {
+        name: "Aradhana Karunagaran",
+        position: "FS Engineer",
+        photo: "b25-aradhana-karunagaran.webp",
+        linkedin: "https://www.linkedin.com/in/aradhana-karunagaran",
+      },
+      {
+        name: "Srihari S",
+        position: "FS Engineer",
+        photo: "b25-srihari-s.webp",
+        linkedin: "https://www.linkedin.com/in/srihari-sivaprakash-290290427",
+      },
+      {
+        name: "Adithyan S",
+        position: "FS Engineer",
+        photo: "b25-adithyan-s.webp",
+        linkedin: "https://www.linkedin.com/in/adithyan-shibju-2794a1382",
+      },
+      {
+        name: "Gowri",
+        position: "FS Engineer",
+        photo: "b25-gowri.webp",
+        linkedin: "https://www.linkedin.com/in/gowri-b6591b380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      },
+      {
+        name: "Vanam Sai Vamsi",
+        position: "FS Engineer",
+        photo: "b25-vanam-sai-vamsi.webp",
+      },
+      {
+        name: "Manchala Charan Reddy",
+        position: "FS Engineer",
+        photo: "b25-manchala-charan-reddy.webp",
+        linkedin: "https://www.linkedin.com/in/charan-reddy-manchala-bb27b1380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      },
+      {
+        name: "Arpith VS",
+        position: "FS Engineer",
+        photo: "b25-arpith-vs.webp",
+      },
+      {
+        name: "Edwin Binoy",
+        position: "FS Engineer",
+        photo: "b25-edwin-binoy.webp",
+      },
+      {
+        name: "Edwin Saju",
+        position: "BAJA Engineer",
+        photo: "b25-edwin-saju.webp",
+        linkedin: "https://www.linkedin.com/in/edwin-saju-37039a436",
+      },
     ],
   },
 ];
