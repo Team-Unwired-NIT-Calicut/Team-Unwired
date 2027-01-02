@@ -769,6 +769,18 @@ export const teamBatches: readonly TeamBatch[] = [
         photo: "b25-yannamani-surya-satya-karthikeya.webp",
         linkedin: "https://www.linkedin.com/in/surya-yannamani-48208037a",
       },
+      {
+        name: "Abhinav A",
+        position: "FS Engineer",
+        photo: "b25-abhinav-a.webp",
+        linkedin: "https://www.linkedin.com/in/abhinav-a-17b944380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      },
+      {
+        name: "Likhith Reddy",
+        position: "FS Engineer",
+        photo: "b25-likhith-reddy.webp",
+        linkedin: "https://www.linkedin.com/in/likhith-reddy-765622401",
+      },
     ],
   },
 ];
